@@ -1,5 +1,3 @@
-Here’s the same content rewritten into **raw wiki markup format** (compatible with MediaWiki / Wikipedia-style syntax):  
-
 ***
 
 = Django Authentication Made Simple: A Beginner’s Step-by-Step Guide =
