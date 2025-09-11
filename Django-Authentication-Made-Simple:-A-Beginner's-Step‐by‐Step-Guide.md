@@ -1,4 +1,4 @@
-# Django Authentication Made Simple: A Beginner's Step-by-Step Guide
+
 
 ## What is Django Authentication?
 
