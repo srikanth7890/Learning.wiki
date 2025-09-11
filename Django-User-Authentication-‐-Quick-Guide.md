@@ -3,9 +3,9 @@
 
 Django's built-in authentication system handles user login, logout, registration, and permissions automatically. It's secure, tested, and ready to use out of the box.
 
-# ##Key Features
+## Key Features :-
 
-User Management: Create, login, logout users
+# User Management: Create, login, logout users
 Password Security: Automatic hashing and validation
 Session Management: Secure user sessions
 Permissions: Control who can access what
