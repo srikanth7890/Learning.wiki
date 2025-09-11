@@ -12,21 +12,7 @@ Django's built-in authentication system handles user login, logout, registration
 - **Permissions**: Control who can access what
 - **Security**: Protection against common attacks
 
-## Simple Example
 
-### 1. Setup URLs
-
-```python
-# urls.py
-from django.contrib.auth import views as auth_views
-from django.urls import path
-
-urlpatterns = [
-    path('login/', auth_views.LoginView.as_view(), name='login'),
-    path('logout/', auth_views.LogoutView.as_view(), name='logout'),
-    path('dashboard/', dashboard_view, name='dashboard'),
-]
-```
 
 ### 2. Create Login Template
 
@@ -70,6 +56,21 @@ def dashboard_view(request):
 {% else %}
     <a href="{% url 'login' %}">Login</a>
 {% endif %}
+```
+## Simple Example
+
+### 1. Setup URLs
+
+```python
+# urls.py
+from django.contrib.auth import views as auth_views
+from django.urls import path
+
+urlpatterns = [
+    path('login/', auth_views.LoginView.as_view(), name='login'),
+    path('logout/', auth_views.LogoutView.as_view(), name='logout'),
+    path('dashboard/', dashboard_view, name='dashboard'),
+]
 ```
 
 ## Key Benefits
