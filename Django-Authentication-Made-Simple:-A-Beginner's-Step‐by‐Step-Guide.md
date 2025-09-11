@@ -12,7 +12,7 @@ Django's built-in authentication system handles user login, logout, registration
 - **Permissions**: Control who can access what
 - **Security**: Protection against common attacks
 
-## Simple Example
+## Step-by-step process
 
 ### 1. Setup URLs
 
@@ -74,7 +74,7 @@ def dashboard_view(request):
 
 ## Key Benefits
 
-- **Quick Setup**: 3 lines of code for basic auth
+- **Quick Setup**: 3 lines of code for basic authentication
 - **Secure**: Built-in protection against attacks
 - **Flexible**: Easy to customize and extend
 - **Tested**: Used by millions of applications
