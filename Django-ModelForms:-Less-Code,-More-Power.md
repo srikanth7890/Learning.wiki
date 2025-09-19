@@ -1,5 +1,10 @@
 ## ModelForms in Django
 ModelForms in Django automatically create forms based on your database models. Instead of manually writing form fields, ModelForms use the fields from your model to build the form, making sure it matches the database structure. They handle data validation using the same rules as your model and make saving data to the database easy with a simple save method. This helps you build forms faster, with less code and fewer errors.
+Key Steps:
+* Define the Model
+* Create a ModelForm
+* Create the View to Handle the Form
+* Create the Template for the Form
 
 
 
