@@ -7,7 +7,7 @@ ModelForms in Django are a feature that automatically creates HTML forms from Dj
 database structure.
 * They apply validation rules based on the model’s field definitions, reducing errors and enhancing 
 data integrity.
-* The form.save() method simplifies saving form data to the database without manual field assignments.
+* The '''form.save()''' method simplifies saving form data to the database without manual field assignments.
 * ModelForms keep your code clean and consistent by updating forms automatically when models change, 
 while still allowing customization.
 
@@ -82,11 +82,8 @@ This final step involves writing an HTML template to render the form on a webpag
 
 - ModelForms reduce code duplication by automatically generating form fields from models.
 - They inherit and apply model validation rules, ensuring consistent and reliable input checking.
-- Changes in models automatically reflect in forms, improving maintainability and reducing errors.
-- Saving and updating data is simplified using the built-in form.save() method.
 - Developers can customize validation, fields, and widgets while still benefiting from automation.
 - They integrate smoothly with Django’s templates and views for easy rendering and error handling.
-- ModelForms promote DRY principles by centralizing form and model logic.
 - They enable rapid prototyping of forms with minimal coding effort.
 
 
