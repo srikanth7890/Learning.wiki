@@ -9,7 +9,11 @@ ModelForms in Django are a feature that automatically creates HTML forms from Dj
 
 ### Example: Student Registration Form
 
-#### Define the Model (models.py)
+#### Step 1: Define the Student Model (models.py):-
+
+This step involves creating a Django model named Student that represents the structure of the data you want to store in the database. The model defines fields such as name, email, and age that correspond to the columns in the database table.
+
+Define the Model (models.py)
 ```python
 from django.db import models
 
